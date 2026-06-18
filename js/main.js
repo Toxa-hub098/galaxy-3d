@@ -77,6 +77,7 @@ function startApp() {
   document.getElementById('info').style.opacity = '1';
   document.getElementById('ui').classList.add('show');
   setTimeout(function(){ document.getElementById('info').style.opacity = '0'; }, 4000);
+  setupAudio();
   initScene();
 }
 
